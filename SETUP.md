@@ -28,7 +28,7 @@ Press `Ctrl + Shift + Esc`, open **Performance**, then **CPU**. At the bottom ri
 
 It is the same village as on your phone. It can only be open on one device at a time.
 
-### 4. Get your free days or a plan
+### 4. Sign in: two free days or a plan
 
 Sign in on https://sentrax.cc with Google or Discord. A new account gets its two free days by itself, once per player. They begin when you first press Play, within 7 days. Or pick a plan.
 
@@ -57,7 +57,7 @@ The screen may turn off, but the PC must not go to sleep.
 You need Android 7.0 or newer, 64-bit ARM and a screen of 16:10 or longer. 4:3 tablets and unfolded foldables are not supported.
 
 1. Install Clash of Clans from the Play Store, log in to your village and set the game to English.
-2. Get your free days or a plan on https://sentrax.cc, open the dashboard on the phone and tap **Download for Android**. Allow your browser to install apps when Android asks.
+2. Sign in on https://sentrax.cc with Google or Discord. A new account has its two free days at once. Open the dashboard on the phone and tap **Download for Android**. Allow your browser to install apps when Android asks.
 3. Follow the start screen of the app: allow restricted settings, switch on Accessibility for Sentrax, then allow battery use and notifications.
 4. Tap **Start**, then **Connect with sentrax.cc**, and confirm the code.
 5. Choose what to farm and press **Play**. Keep the phone charging and do not lock it by hand.

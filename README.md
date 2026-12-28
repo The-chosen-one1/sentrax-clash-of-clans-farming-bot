@@ -65,6 +65,22 @@ Website and download: https://sentrax.cc
 
 ![The Builder Base page: upgrades, visits and attacks](images/builder_base.png)
 
+## Questions
+
+**Does it touch my clan?** It never leaves or changes a clan. Donations are optional.
+
+**Can I use it on two PCs?** Yes. Your plan lets one of them farm at a time. Each extra device that farms at the same time costs €1.99 a month (Lifetime: €19.99 once).
+
+**Can I play the village myself?** Yes, but not at the same time. The same village cannot be open on two devices.
+
+**Which language does the game need?** English. In any other language Sentrax stops and tells you so.
+
+**It says nothing and does not attack. What now?** Look at the [known problems](KNOWN_PROBLEMS.md) first. Nothing there? Send a bug report with the last lines of the log in the app.
+
+**What if it does not run on my PC?** You get your money back if our support cannot fix it: ask within 7 days of the purchase, while your licence has farmed less than 2 hours. The [refund policy](https://sentrax.cc/refunds) has the details.
+
+**My account was banned. Do I get my money back?** No. The risk is yours, and that is why it stands at the top of this page.
+
 ## Help
 
 - Something does not work: look at the [known problems](KNOWN_PROBLEMS.md), then [report it here](../../issues/new/choose).

@@ -30,7 +30,7 @@ It is the same village as on your phone. It can only be open on one device at a 
 
 ### 4. Get your free days or a plan
 
-Sign in on https://sentrax.cc with Google or Discord and start your two free days in the dashboard, or pick a plan. The free days begin when you first press Play, within 7 days.
+Sign in on https://sentrax.cc with Google or Discord. A new account gets its two free days by itself, once per player. They begin when you first press Play, within 7 days. Or pick a plan.
 
 ### 5. Install Sentrax
 

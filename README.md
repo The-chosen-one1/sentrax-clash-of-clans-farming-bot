@@ -1,0 +1,78 @@
+# Sentrax
+
+Sentrax is a farming bot for Clash of Clans. It runs on Windows with Google Play Games, and on Android as a beta. This page holds the setup guide, the release notes, the known problems and the bug reports. The program itself is not open source, and there is no code or installer here.
+
+**[Setup guide](SETUP.md)** · **[Release notes](CHANGELOG.md)** · **[Known problems](KNOWN_PROBLEMS.md)** · **[Report a bug](../../issues/new/choose)**
+
+## Read this first
+
+Bots break the terms of service of Clash of Clans, and an account can be banned for using one. Nobody can promise that this will not happen to yours, and neither can we. Use an account you can afford to lose.
+
+## What it does on Windows
+
+- Searches for a base with the minimum loot you set, attacks with the army you trained and starts the next search.
+- Farms the Home Village and the Builder Base.
+- Starts upgrades when a builder is free and keeps the Laboratory working.
+- Turns full storages into walls.
+- Takes turns between several accounts, each with its own settings.
+- Works while the game window is minimised, so your mouse and keyboard stay free.
+
+![The Attacks page: loot filter, battle options and breaks](images/attacks.png)
+
+## What it does not do
+
+- It does not run on BlueStacks, LDPlayer or any other emulator, and not on iPhone, iPad, Mac or Linux.
+- It does not let you plan the attack. You choose the army, Sentrax decides where and when troops, spells and hero abilities go.
+- It does not use gem buttons.
+- It never asks for your Supercell or Google password. You sign in to the game yourself.
+- It does not win every battle. It is made for loot, not for three stars.
+
+![The Upgrades page: buildings, laboratory, goal and priorities](images/upgrades.png)
+
+## Android (beta)
+
+No root and no PC needed. The game has to stay open on the screen while Sentrax farms, so a spare phone is best. The app cannot do everything the Windows version does: Discord messages, the Smart loot filter, reading the building levels and Clan Games are missing. Walls and account switching are not proven there yet.
+
+## What you need
+
+| | |
+|---|---|
+| Windows | Windows 10 (version 2004) or 11 |
+| Memory | 8 GB RAM |
+| Processor | 4 physical cores, virtualization switched on |
+| Graphics | Intel UHD 630 or better |
+| Storage | 10 GB free on an SSD |
+| Game | Google Play Games for PC (free), Clash of Clans set to English |
+| Or a phone | Android 7.0 or newer, 64-bit ARM, screen 16:10 or longer |
+
+The PC has to stay on and must not go to sleep. The screen may turn off.
+
+## Price
+
+Two free days with up to 16 hours of farming, once per player, without payment. You sign in with Google or Discord, and the two days start when you first press Play. After that:
+
+| Plan | Price |
+|---|---|
+| 1 month | €2.99 |
+| 3 months | €7.99 |
+| 6 months | €14.99 |
+| 12 months | €26.99 |
+| Lifetime | €99.99 once |
+
+Every plan has every feature. All plans except Lifetime renew until you cancel, which takes one click. One device farms at a time.
+
+Website and download: https://sentrax.cc
+
+![The Builder Base page: upgrades, visits and attacks](images/builder_base.png)
+
+## Help
+
+- Something does not work: look at the [known problems](KNOWN_PROBLEMS.md), then [report it here](../../issues/new/choose).
+- Questions about your account or a payment: please not here, issues are public. Write to support@sentrax.cc or use the support chat on the website.
+- Discord: https://discord.gg/Kw7wG7Bbtx
+
+---
+
+The pictures show version 1.1.7.51 with example settings.
+
+Sentrax is not affiliated with, endorsed or sponsored by Supercell or Google. © 2026 Sentrax. All rights reserved.

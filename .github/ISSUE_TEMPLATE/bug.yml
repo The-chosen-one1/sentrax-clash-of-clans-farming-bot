@@ -1,0 +1,74 @@
+name: Bug report
+description: Something in Sentrax does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Please leave out player, clan and village names, player tags, e-mail addresses, licence or device keys, codes and payment details. Cover names in pictures before you add them.
+
+        Questions about your account or a payment go to support@sentrax.cc, not here.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Where does Sentrax run?
+      options:
+        - Windows 11
+        - Windows 10
+        - Android (beta)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Sentrax version
+      description: You find it in the settings of the app.
+      placeholder: 1.1.7.51
+    validations:
+      required: true
+  - type: input
+    id: townhall
+    attributes:
+      label: Town Hall level
+      description: For the Builder Base, the Builder Hall level.
+      placeholder: Town Hall 14
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is it about?
+      options:
+        - Installing or connecting
+        - Attacks
+        - Upgrades or walls
+        - Builder Base
+        - Account switching
+        - The app window
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect? The time helps, too.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Does it happen again?
+      description: If you know how, write the steps. "Only once" is a good answer as well.
+  - type: textarea
+    id: message
+    attributes:
+      label: Message or log line
+      description: Copy only the lines that matter. Take out names, addresses and keys first.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send it
+      options:
+        - label: My text and pictures contain no names, player tags, e-mail addresses, keys or codes.
+          required: true

@@ -1,6 +1,6 @@
 # Known problems
 
-For version 1.1.7.51 on Windows and the public Android beta. Last changed: 28 December 2026.
+For version 1.1.7.52 on Windows and the public Android beta. Last changed: 29 December 2026.
 
 Your problem is not here? [Report it](../../issues/new/choose).
 
@@ -8,7 +8,6 @@ Your problem is not here? [Report it](../../issues/new/choose).
 
 | What happens | What you can do |
 |---|---|
-| **It starts but never attacks when your Windows user name has letters like ö, é, İ, ł or Cyrillic or Chinese letters.** Sentrax is installed under that name and does not find its own pictures there. A repair is being tested. | Until the repair is out, it can help to uninstall Sentrax and install it again into a folder without such letters, for example `C:\Sentrax`. |
 | **Builder Base stops attacking after a new Army Camp.** The new camp is empty, and with an empty camp the game allows no attack. Sentrax leaves it to you and says so in the log. | In the Builder Base tap **Battle**, then **Edit Army**, and choose troops for the empty camp. |
 | **A siege machine opens too early.** This can happen while all your heroes are being upgraded. | Leave the siege machine out of the army until a hero is back. |
 | **One account that cannot be opened holds up the others**, for example because it is no longer in your Supercell ID list. | Turn that account off on the **Accounts** page. |

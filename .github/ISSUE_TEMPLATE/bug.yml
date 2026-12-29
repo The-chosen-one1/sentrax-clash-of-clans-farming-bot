@@ -23,7 +23,7 @@ body:
     attributes:
       label: Sentrax version
       description: You find it in the settings of the app.
-      placeholder: 1.1.7.51
+      placeholder: 1.1.7.52
     validations:
       required: true
   - type: input

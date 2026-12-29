@@ -4,6 +4,13 @@ Windows versions that went out to customers, newest first. Numbers that are miss
 
 With all details: https://sentrax.cc/news
 
+## 1.1.7.52 (29 December 2026)
+
+**Fixed**
+
+- Sentrax attacks under every Windows user name, also with letters like ö, İ, ł or Cyrillic or Chinese letters. Before, it could not load its own pictures there and never started an attack.
+- Your amount for walls also counts when walls are on for one account only
+
 ## 1.1.7.51 (24 December 2026)
 
 **Improved**

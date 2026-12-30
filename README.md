@@ -1,8 +1,8 @@
-# Sentrax
+# Sentrax: Clash of Clans bot for PC, no emulator
 
-Sentrax is a farming bot for Clash of Clans. It runs on Windows with Google Play Games, and on Android as a beta. This page holds the setup guide, the release notes, the known problems and the bug reports. The program itself is not open source, and there is no code or installer here.
+Farming takes hours. Sentrax does it for you: this Clash of Clans bot (CoC bot) attacks for loot and spends it on upgrades and walls, in Google Play Games on Windows, and on Android as a beta. It is a paid program. The code is not open source, so you find no code and no installer here, but the setup guide, the release notes, the known problems and the bug reports.
 
-**[Try it free for 2 days at sentrax.cc](https://sentrax.cc)**: up to 16 hours of farming, once per player, no payment.
+**[Try it free for 2 days at sentrax.cc](https://sentrax.cc)**: up to 16 hours of farming, once per player and PC, no payment.
 
 **[Setup guide](SETUP.md)** · **[Release notes](CHANGELOG.md)** · **[Known problems](KNOWN_PROBLEMS.md)** · **[Report a bug](../../issues/new/choose)**
 
@@ -51,7 +51,7 @@ The PC has to stay on and must not go to sleep. The screen may turn off.
 
 ## Price
 
-Two free days with up to 16 hours of farming, once per player, without payment. You sign in with Google or Discord, and the two days start when you first press Play. After that:
+Two free days with up to 16 hours of farming, once per player and PC, without payment. Sign in with Google, Discord or just an e-mail address: with Google or Discord the free days are there at once, with an e-mail address they come when you connect Sentrax on your Windows PC. They start when you first press Play. After that:
 
 | Plan | Price |
 |---|---|
@@ -68,6 +68,8 @@ Website and download: https://sentrax.cc
 ![The Builder Base page: upgrades, visits and attacks](images/builder_base.png)
 
 ## Questions
+
+**Is there a Clash of Clans bot for Google Play Games, without BlueStacks?** Yes, Sentrax is one. It plays in Google Play Games, Google's own program for Windows, so you need no emulator.
 
 **Does it touch my clan?** It never leaves or changes a clan. Donations are optional.
 

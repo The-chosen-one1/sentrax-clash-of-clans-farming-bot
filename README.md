@@ -1,6 +1,6 @@
 # Sentrax: Clash of Clans farming bot for PC, no emulator
 
-Farming takes hours. Sentrax does it for you. This Clash of Clans bot (CoC bot) farms on its own: it attacks for loot and spends it on upgrades and walls, in Google Play Games on Windows, and on Android as a beta. It is a paid program. The code is not open source, so you find no code and no installer here, but the setup guide, the release notes, the known problems and the bug reports.
+Farming takes hours. Sentrax does it for you. This Clash of Clans bot (CoC bot) farms on its own: on Windows, in Google Play Games, it attacks for loot and spends it on upgrades and walls. There is also an Android beta, which can do less. It is a paid program. The code is not open source, so you find no code and no installer here, but the setup guide, the release notes, the known problems and the bug reports.
 
 **[Try it free for 2 days at sentrax.cc](https://sentrax.cc)**: no payment, once per player and PC. In these 2 days it farms for up to 16 hours.
 
@@ -33,7 +33,7 @@ Bots break the terms of service of Clash of Clans, and an account can be banned 
 
 ## Android (beta)
 
-No root and no PC needed. The game has to stay open on the screen while Sentrax farms, so a spare phone is best. The app cannot do everything the Windows version does: Discord messages, the Smart loot filter, reading the building levels and Clan Games are missing. Walls and account switching are not proven there yet.
+No root and no PC needed. The game has to stay open on the screen while Sentrax farms, so a spare phone is best. The app cannot do everything the Windows version does: Discord messages, the Smart loot filter, reading the building levels, watching the gem count, Clan Games and stopping by itself are missing, and your loot is shown in the app, not in the dashboard. Walls and account switching are not proven there yet.
 
 ## What you need
 

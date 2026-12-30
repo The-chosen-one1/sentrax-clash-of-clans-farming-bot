@@ -1,6 +1,6 @@
 # Known problems
 
-For version 1.1.7.52 on Windows and the public Android beta. Last changed: 29 December 2026.
+For version 1.1.7.52 on Windows and the public Android beta. Last changed: 31 December 2026.
 
 Your problem is not here? [Report it](../../issues/new/choose).
 
@@ -12,6 +12,9 @@ Your problem is not here? [Report it](../../issues/new/choose).
 | **A siege machine opens too early.** This can happen while all your heroes are being upgraded. | Leave the siege machine out of the army until a hero is back. |
 | **One account that cannot be opened holds up the others**, for example because it is no longer in your Supercell ID list. | Turn that account off on the **Accounts** page. |
 | **Android: the app stops after a while.** The beta can run out of memory. | Start it again. Closing other apps first can help. |
+| **Android: some switches do nothing.** The app shows switches for the Smart loot filter, Discord messages and the village data, but these work on the PC only. | Set a fixed loot minimum instead. |
+| **Android: a stop goal is ignored.** | Press **Stop** yourself. |
+| **Android: upgrades start with the goal "Rush Town Hall",** and the app does not ask you. | Choose your goal on the **Upgrades** page before you switch upgrades on. |
 
 ## Limits, not faults
 
@@ -21,7 +24,7 @@ Your problem is not here? [Report it](../../issues/new/choose).
 - With **full storages** and nothing left to buy, loot is lost, for a bot as well as for a player.
 - After a **Clash of Clans update** a changed screen can stop Sentrax until we have adapted it.
 - Our server restarts once a day between 4:00 and 5:00 German time. The website may not answer for a few minutes. Sentrax on your PC keeps farming.
-- On Android, Discord messages, the Smart loot filter, reading the building levels and Clan Games are missing. Walls and account switching are not proven there yet.
+- On Android, Discord messages, the Smart loot filter, reading the building levels, watching the gem count, Clan Games and stopping by itself are missing, and your loot is shown in the app, not in the dashboard. Walls and account switching are not proven there yet.
 
 ## Often asked
 

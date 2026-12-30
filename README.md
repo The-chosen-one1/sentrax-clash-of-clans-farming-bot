@@ -2,7 +2,7 @@
 
 Farming takes hours. Sentrax does it for you. This Clash of Clans bot (CoC bot) farms on its own: it attacks for loot and spends it on upgrades and walls, in Google Play Games on Windows, and on Android as a beta. It is a paid program. The code is not open source, so you find no code and no installer here, but the setup guide, the release notes, the known problems and the bug reports.
 
-**[Try it free for 2 days at sentrax.cc](https://sentrax.cc)**: up to 16 hours of farming, once per player and PC, no payment.
+**[Try it free for 2 days at sentrax.cc](https://sentrax.cc)**: no payment, once per player and PC. In these 2 days it farms for up to 16 hours.
 
 **[Setup guide](SETUP.md)** · **[Release notes](CHANGELOG.md)** · **[Known problems](KNOWN_PROBLEMS.md)** · **[Report a bug](../../issues/new/choose)**
 

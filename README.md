@@ -2,6 +2,8 @@
 
 Sentrax is a farming bot for Clash of Clans. It runs on Windows with Google Play Games, and on Android as a beta. This page holds the setup guide, the release notes, the known problems and the bug reports. The program itself is not open source, and there is no code or installer here.
 
+**[Try it free for 2 days at sentrax.cc](https://sentrax.cc)**: up to 16 hours of farming, once per player, no payment.
+
 **[Setup guide](SETUP.md)** · **[Release notes](CHANGELOG.md)** · **[Known problems](KNOWN_PROBLEMS.md)** · **[Report a bug](../../issues/new/choose)**
 
 ## Read this first
@@ -80,6 +82,14 @@ Website and download: https://sentrax.cc
 **What if it does not run on my PC?** You get your money back if our support cannot fix it: ask within 7 days of the purchase, while your licence has farmed less than 2 hours. The [refund policy](https://sentrax.cc/refunds) has the details.
 
 **My account was banned. Do I get my money back?** No. The risk is yours, and that is why it stands at the top of this page.
+
+## Free tools
+
+You do not need Sentrax or an account for these.
+
+- **[What Town Hall are you really?](https://sentrax.cc/real-town-hall)** Paste the data export of your village and see which Town Hall your levels belong to, and what to upgrade first. The page calculates in your browser, your village data is not sent to us.
+- **[What walls cost](https://sentrax.cc/clash-of-clans-wall-cost)** at every level, and how many attacks that is.
+- **[How much loot an attack brings](https://sentrax.cc/clash-of-clans-loot-per-attack)**, counted in 1,924 battles of our own accounts.
 
 ## Help
 

@@ -1,6 +1,6 @@
-# Sentrax: Clash of Clans bot for PC, no emulator
+# Sentrax: Clash of Clans farming bot for PC, no emulator
 
-Farming takes hours. Sentrax does it for you: this Clash of Clans bot (CoC bot) attacks for loot and spends it on upgrades and walls, in Google Play Games on Windows, and on Android as a beta. It is a paid program. The code is not open source, so you find no code and no installer here, but the setup guide, the release notes, the known problems and the bug reports.
+Farming takes hours. Sentrax does it for you. This Clash of Clans bot (CoC bot) farms on its own: it attacks for loot and spends it on upgrades and walls, in Google Play Games on Windows, and on Android as a beta. It is a paid program. The code is not open source, so you find no code and no installer here, but the setup guide, the release notes, the known problems and the bug reports.
 
 **[Try it free for 2 days at sentrax.cc](https://sentrax.cc)**: up to 16 hours of farming, once per player and PC, no payment.
 
@@ -10,6 +10,8 @@ Farming takes hours. Sentrax does it for you: this Clash of Clans bot (CoC bot) 
 
 Bots break the terms of service of Clash of Clans, and an account can be banned for using one. Nobody can promise that this will not happen to yours, and neither can we. Use an account you can afford to lose.
 
+![The Attacks page: loot filter, battle options and breaks](images/attacks.png)
+
 ## What it does on Windows
 
 - Searches for a base with the minimum loot you set, attacks with the army you trained and starts the next search.
@@ -18,8 +20,6 @@ Bots break the terms of service of Clash of Clans, and an account can be banned 
 - Turns full storages into walls.
 - Takes turns between several accounts, each with its own settings.
 - Works while the game window is minimised, so your mouse and keyboard stay free.
-
-![The Attacks page: loot filter, battle options and breaks](images/attacks.png)
 
 ## What it does not do
 

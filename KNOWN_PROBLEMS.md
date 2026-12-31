@@ -8,6 +8,8 @@ Your problem is not here? [Report it](../../issues/new/choose).
 
 | What happens | What you can do |
 |---|---|
+| **Windows: in a rare case Sentrax can press a gem button.** This can happen before version 1.2.0, when all builders are busy. | Until you have 1.2.0: open **Upgrades** and set **Remove obstacles** to **Off**. Then press **Stop** and **Play**, it counts from the next start. |
+| **Android: in a rare case the app can press a gem button.** This can happen before version 0.9.8, when all builders are busy. | Until you have 0.9.8: stop Sentrax, open **Upgrades**, switch off **Upgrade buildings**, then press **Play**. Sentrax keeps attacking, but starts no upgrades, walls or research and removes no obstacles until you switch it on again. |
 | **Builder Base stops attacking after a new Army Camp.** The new camp is empty, and with an empty camp the game allows no attack. Sentrax leaves it to you and says so in the log. | In the Builder Base tap **Battle**, then **Edit Army**, and choose troops for the empty camp. |
 | **A siege machine opens too early.** This can happen while all your heroes are being upgraded. | Leave the siege machine out of the army until a hero is back. |
 | **One account that cannot be opened holds up the others**, for example because it is no longer in your Supercell ID list. | Turn that account off on the **Accounts** page. |

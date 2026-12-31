@@ -66,7 +66,7 @@ Sentrax uses Accessibility to see the game and to tap for you. Install the app o
 
 ## Updates and uninstalling
 
-Updates on Windows install themselves. To uninstall: **Windows Settings > Apps > Installed apps > Sentrax > Uninstall**, then remove the PC under **Devices** in your dashboard.
+On Windows the app shows every update by itself, one click installs it. To uninstall: **Windows Settings > Apps > Installed apps > Sentrax > Uninstall**, then remove the PC under **Devices** in your dashboard.
 
 ## It does not work?
 

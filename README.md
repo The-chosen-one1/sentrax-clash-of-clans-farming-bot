@@ -25,7 +25,7 @@ Bots break the terms of service of Clash of Clans, and an account can be banned 
 
 - It does not run on BlueStacks, LDPlayer or any other emulator, and not on iPhone, iPad, Mac or Linux.
 - It does not let you plan the attack. You choose the army, Sentrax decides where and when troops, spells and hero abilities go.
-- It does not use gem buttons.
+- Sentrax is built not to use gem buttons, and on the PC it watches your gem count while it plays. On Android, versions before 0.9.8 can press one in a rare case. Version 0.9.8 closes that.
 - It never asks for your Supercell or Google password. You sign in to the game yourself.
 - It does not win every battle. It is made for loot, not for three stars.
 

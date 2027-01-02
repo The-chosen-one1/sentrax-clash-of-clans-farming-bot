@@ -4,6 +4,27 @@ Windows versions that went out to customers, newest first. Numbers that are miss
 
 With all details: https://sentrax.cc/news
 
+## 1.2.0 (2 January 2027)
+
+**New and better**
+
+- Sentrax plays both stages of a Builder Base attack, and free builders there get their next upgrade
+- You choose what gets upgraded first: put your favourite buildings in order
+- The next research starts by itself, in the Laboratory and the Star Laboratory
+- One village is full? Sentrax moves on to the next one (turn on account switching)
+- Restarts a stuck game, and Stop calls off a waiting restart. If Sentrax is stopped after this update, press Play once
+- Troops left on the bar get another try at another spot
+- Asks your clan for troops, once an hour at most, only when your Clan Castle has room
+- Builder Base: troops go in from all sides, about twice the loot per attack in our test (20 attacks each way, same army). It also collects the gems of your Gem Mine
+- First start: a short list shows what is still missing
+- Friends can try Sentrax free for 2 days: up to 16 hours of farming, no payment, once per player and PC
+
+**Fixed**
+
+- Closes the window "All builders are busy". There the game offers another builder for gems, and in rare cases Sentrax could press that button. Now it only presses the X and tries the upgrade again later
+- The loot minimum goes back up once bases are found quickly again
+- Many walls at once: an upgrade window that stayed open is recognised better
+
 ## 1.1.7.52 (29 December 2026)
 
 **Fixed**
